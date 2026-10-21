@@ -1,8 +1,8 @@
 <!-- owner: Automata | zone: technical | purpose: Catalog of dashboards shipped by the dashboards repo -->
 # Catalog
 
-One dashboard per topic at `dashboards/<name>.json`; nest under
-`dashboards/<topic>/` only when a topic needs multiple dashboards.
+One dashboard lives at `dashboards/<name>.json`. If a topic needs multiple
+dashboards, nest them under `dashboards/<topic>/`.
 
 | File | Title | uid |
 | --- | --- | --- |

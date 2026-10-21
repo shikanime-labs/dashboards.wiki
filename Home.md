@@ -2,11 +2,11 @@
 # Dashboards
 
 Grafana dashboards for the Shikanime fleet. The Grafana operator pulls each
-dashboard from this repo by tag; app manifests carry only the
+dashboard from this repo by tag. App manifests carry only the
 `GrafanaDashboard` CR pointing here.
 
 - Upstream: <https://github.com/shikanime-labs/dashboards>
-- Language: JSON (Grafana dashboard model)
+- Language: JSON, the Grafana dashboard model
 - License: Apache-2.0
 
 ## Pages
