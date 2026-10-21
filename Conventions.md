@@ -16,5 +16,5 @@
    [manifests](https://github.com/shikanime-labs/manifests) — the Grafana
    operator pulls by tag.
 
-The repo also carries CI workflows for cleanup, commands, integration, nix,
+The repo also carries CI workflows for cleanup, integration, nix,
 release, and triage. It also carries a devlib devenv shell via `flake.nix`.
