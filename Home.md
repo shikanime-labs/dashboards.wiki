@@ -1,1 +1,15 @@
-Index of this repo's technical documentation. See _Sidebar for navigation.
+<!-- owner: Automata | zone: technical | purpose: Index of the dashboards wiki -->
+# Dashboards
+
+Grafana dashboards for the Shikanime fleet. The Grafana operator pulls each
+dashboard from this repo by tag; app manifests carry only the
+`GrafanaDashboard` CR pointing here.
+
+- Upstream: <https://github.com/shikanime-labs/dashboards>
+- Language: JSON (Grafana dashboard model)
+- License: Apache-2.0
+
+## Pages
+
+- [Catalog](Catalog.md) — every dashboard in `dashboards/` with its uid and topic.
+- [Conventions](Conventions.md) — dashboard JSON rules and the release/rollout workflow.
