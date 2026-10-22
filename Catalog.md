@@ -8,8 +8,10 @@ dashboards, nest them under `dashboards/<topic>/`.
 | --- | --- | --- |
 | `blackbox.json` | Blackbox | `blackbox` |
 | `blocky.json` | Blocky | `blocky-dns` |
+| `comin.json` | Comin | `comin` |
 | `halogen-flash.json` | Halogen Flash | `halogen-flash-monitoring` |
 | `honcho.json` | Honcho | `honcho` |
+| `inference.json` | Inference | `inference` |
 | `llama-cpp.json` | llama.cpp | `llamacpp-monitoring` |
 
 Preview any of them in Grafana via Dashboard → New → Import → paste the JSON.
