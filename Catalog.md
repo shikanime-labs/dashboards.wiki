@@ -13,5 +13,7 @@ dashboards, nest them under `dashboards/<topic>/`.
 | `honcho.json` | Honcho | `honcho` |
 | `inference.json` | Inference | `inference` |
 | `llama-cpp.json` | llama.cpp | `llamacpp-monitoring` |
+| `power.json` | Power Usage | `power` |
+| `security.json` | Security | `security` |
 
 Preview any of them in Grafana via Dashboard → New → Import → paste the JSON.
