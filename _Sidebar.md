@@ -2,3 +2,4 @@
 - [Home](Home.md)
 - [Catalog](Catalog.md)
 - [Conventions](Conventions.md)
+- [Power-Dashboard](Power-Dashboard.md)

@@ -17,3 +17,6 @@ dashboards, nest them under `dashboards/<topic>/`.
 | `security.json` | Security | `security` |
 
 Preview any of them in Grafana via Dashboard → New → Import → paste the JSON.
+
+The Power dashboard's metric sources and window stats are documented in
+[Power Dashboard](Power-Dashboard.md).

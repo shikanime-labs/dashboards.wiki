@@ -13,3 +13,4 @@ dashboard from this repo by tag. App manifests carry only the
 
 - [Catalog](Catalog.md) — every dashboard in `dashboards/` with its uid and topic.
 - [Conventions](Conventions.md) — dashboard JSON rules and the release/rollout workflow.
+- [Power-Dashboard](Power-Dashboard.md) — metric sources behind the Power Usage dashboard.
