@@ -9,10 +9,12 @@ dashboards, nest them under `dashboards/<topic>/`.
 | `blackbox.json` | Blackbox | `blackbox` |
 | `blocky.json` | Blocky | `blocky-dns` |
 | `comin.json` | Comin | `comin` |
+| `flux.json` | Flux | `flux` |
 | `halogen-flash.json` | Halogen Flash | `halogen-flash-monitoring` |
 | `honcho.json` | Honcho | `honcho` |
 | `inference.json` | Inference | `inference` |
 | `llama-cpp.json` | llama.cpp | `llamacpp-monitoring` |
+| `longhorn.json` | Longhorn | `longhorn` |
 | `power.json` | Power Usage | `power` |
 | `security.json` | Security | `security` |
 
